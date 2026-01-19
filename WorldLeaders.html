@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Famous World Leaders</title>
+
+    <style>
+        header {
+            background-color: #ffffff;
+            color: rgb(0, 0, 0);
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 30px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            padding: 20px;
+            text-align: center;
+        }
+
+        .card h2 {
+            margin-top: 0;
+            color: #000000;
+        }
+
+        .leader-img {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin: 15px auto;
+            display: block;
+            border: 3px solid #ddd;
+        }
+
+        a {
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Most Famous World Leaders</h1>
+    <p>Influential leaders who shaped world history</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Nelson Mandela</h2>
+        <a href="https://en.wikipedia.org/wiki/Nelson_Mandela" target="_blank">
+            <img src="Mandela.webp" alt="Nelson Mandela" class="leader-img">
+        </a>
+        <p>Anti-apartheid leader and former President of South Africa.</p>
+    </div>
+
+    <div class="card">
+        <h2>Mahatma Gandhi</h2>
+        <a href="https://en.wikipedia.org/wiki/Mahatma_Gandhi" target="_blank">
+            <img src="Mahatma.webp" alt="Mahatma Gandhi" class="leader-img">
+        </a>
+        <p>Leader of India’s non-violent independence movement.</p>
+    </div>
+
+    <div class="card">
+        <h2>Abraham Lincoln</h2>
+        <a href="https://en.wikipedia.org/wiki/Abraham_Lincoln" target="_blank">
+            <img src="abraham.jpg" alt="Abraham Lincoln" class="leader-img">
+        </a>
+        <p>16th President of the United States who ended slavery.</p>
+    </div>
+
+    <div class="card">
+        <h2>Winston Churchill</h2>
+        <a href="https://en.wikipedia.org/wiki/Winston_Churchill" target="_blank">
+            <img src="Windston.jpg" alt="Winston Churchill" class="leader-img">
+        </a>
+        <p>Prime Minister of the UK during World War II.</p>
+    </div>
+
+    <div class="card">
+        <h2>Napoleon Bonaparte</h2>
+        <a href="https://en.wikipedia.org/wiki/Napoleon" target="_blank">
+            <img src="napolean.webp" alt="Napoleon Bonaparte" class="leader-img">
+        </a>
+        <p>French military leader and emperor.</p>
+    </div>
+  
+    <div class="card">
+        <h2>Joseph Stalin</h2>
+        <a href="https://en.wikipedia.org/wiki/Joseph_Stalin" target="_blank">
+            <img src="joseph.png" alt="Joseph Stalin" class="leader-img">
+        </a>
+        <p>The worlds most hated man, and also the leader of the soviet union</p>
+    </div>
+</div>
+
+</body>
+</html>
